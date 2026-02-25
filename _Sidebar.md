@@ -1,6 +1,6 @@
 | Command              | Supported models                     | Syntax                                                                                  |
 |----------------------|--------------------------------------|-----------------------------------------------------------------------------------------|
-| AUXIO‡               | BS2p                                 | **AUXIO**                                                                               |
+| [AUXIO](/AUXIO)               | BS2p                                 | **AUXIO**                                                                               |
 | BRANCH²              | All                                  | **BRANCH** Offset, [Address1, Address2, ...AddressN]                                    |
 | BUTTON               | All                                  | **BUTTON** Pin, Downstate, Delay, Rate, Workspace, TargetState, Address                 |
 | COMPARE              | BS2px                                | **COMPARE** Mode, Result                                                                |
