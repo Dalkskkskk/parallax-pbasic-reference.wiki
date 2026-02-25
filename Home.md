@@ -11,7 +11,6 @@
 <img width="33" height="33" alt="image" src="https://github.com/user-attachments/assets/8c370d92-895b-4fe5-b367-d537cbb13d2a" />
 <img width="33" height="33" alt="image" src="https://github.com/user-attachments/assets/5e9e7668-4d14-4ef5-bae4-709f97a5f9b6" />
 <img width="33" height="33" alt="image" src="https://github.com/user-attachments/assets/7e2f5bcb-64da-4ad3-85a4-ceeed66860a4" />
-
 ---
 
 ## Notes on Syntax
